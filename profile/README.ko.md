@@ -20,13 +20,13 @@
 </td>
 <td width="50%" valign="top">
 <h3><img src="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/icon.png" width="32" height="32" align="top" alt=""> <a href="https://github.com/dot-buddy/pipden/blob/main/README.ko.md">pipden</a></h3>
-<p><b>Claude Code 세션을 여럿 켜 두는 사람의 터미널</b><br>어느 세션이 일하는 중이고 어느 세션이 묻고 있는지 사이드바에 보여요. 껐다 켜도 탭과 대화가 그대로 돌아와요.</p>
+<p><b>탭은 스무 개, 나를 기다리는 탭은 하나. 한눈에 찾아요.</b><br>작고 빠른 터미널이에요. 앱을 끄거나 맥을 재부팅해도 창과 탭이 그대로 돌아와요. Claude Code를 쓰면 어느 세션이 나를 기다리는지도 보여 주고 대화까지 이어 줘요.</p>
 <p><a href="https://github.com/dot-buddy/pipden/blob/main/README.ko.md"><b>설치와 사용법</b></a></p>
 </td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/dot-buddy/dot-buddy/main/docs/media/hero.ko.gif" alt="창 위를 걷다가 세션이 끝나면 말풍선을 띄우는 도트 친구"></td>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/window-dark.png"><img src="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/window-light.png" alt="왼쪽에 작업 공간, 오른쪽에 터미널이 있는 pipden 창"></picture></td>
+<td><img src="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/demo.gif" alt="다른 워크스페이스의 세션이 질문하면 Pip이 알려 주고, pipden을 껐다 켜면 탭과 대화가 돌아오는 화면"></td>
 </tr>
 </table>
 

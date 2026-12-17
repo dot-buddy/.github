@@ -20,13 +20,13 @@
 </td>
 <td width="50%" valign="top">
 <h3><img src="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/icon.png" width="32" height="32" align="top" alt=""> <a href="https://github.com/dot-buddy/pipden">pipden</a></h3>
-<p><b>The terminal for many Claude Code sessions.</b><br>The sidebar shows which session is running and which one is asking. Quit or reboot, and your tabs and conversations come back.</p>
+<p><b>Twenty tabs open, one of them waiting for you. See which.</b><br>A small, fast terminal. Quit it or restart the Mac, and your windows and tabs come back. With Claude Code, it also shows which session needs you and brings the conversations back.</p>
 <p><a href="https://github.com/dot-buddy/pipden#install"><b>Install</b></a> · <a href="https://github.com/dot-buddy/pipden#readme">Read more</a></p>
 </td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/dot-buddy/dot-buddy/main/docs/media/hero.gif" alt="Dot Buddy walking on a window and showing a speech bubble when a session finishes"></td>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/window-dark.png"><img src="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/window-light.png" alt="A pipden window with workspaces on the left and a terminal"></picture></td>
+<td><img src="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/demo.gif" alt="A session in another workspace asks something and Pip shows it; after quitting and opening pipden again, the tabs and conversations are back"></td>
 </tr>
 </table>
 
