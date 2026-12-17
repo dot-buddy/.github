@@ -6,7 +6,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/doldoldol21/dot-buddy/main/docs/media/hero.gif" width="640" alt="Dot Buddy walking on top of windows and showing a speech bubble when a Claude Code session finishes"></p>
 
-<p align="center"><a href="https://doldoldol21.github.io/dot-buddy/"><img src="https://raw.githubusercontent.com/dot-buddy/characters/main/site/download.gif" width="382" alt="Download Dot Buddy, free for macOS 13 or later"></a></p>
+<p align="center"><a href="https://dot-buddy.github.io/"><img src="https://raw.githubusercontent.com/dot-buddy/characters/main/site/download.gif" width="382" alt="Download Dot Buddy, free for macOS 13 or later"></a></p>
 
 | | |
 |---|---|
