@@ -1,18 +1,51 @@
-<p align="center"><img src="https://raw.githubusercontent.com/dot-buddy/dot-buddy/main/docs/media/icon.png" width="96" alt="" style="image-rendering: pixelated"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dot-buddy/.github/main/profile/media/universe-dark.gif">
+    <img src="https://raw.githubusercontent.com/dot-buddy/.github/main/profile/media/universe-light.gif" width="800" alt="Dot Buddy. Small tools with friendly faces, for people who build software. Nine pixel characters stand in a row and wave one after another.">
+  </picture>
+</p>
 
-<h3 align="center">Dot Buddy</h3>
+<p align="center">English | <a href="https://github.com/dot-buddy/.github/blob/main/profile/README.ko.md">한국어</a></p>
 
-<p align="center">A pixel pet that lives on your Mac desktop and tells you when your coding agent is done.</p>
+<p align="center">We make open-source Mac apps for people who keep coding agents running.<br>Each app does one job, and they all come from the same pixel world.</p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/dot-buddy/dot-buddy/main/docs/media/hero.gif" width="640" alt="Dot Buddy walking on top of windows and showing a speech bubble when a Claude Code session finishes"></p>
+## Apps
 
-<p align="center"><a href="https://dot-buddy.github.io/"><img src="https://raw.githubusercontent.com/dot-buddy/characters/main/site/download.gif" width="382" alt="Download Dot Buddy, free for macOS 13 or later"></a></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><img src="https://raw.githubusercontent.com/dot-buddy/dot-buddy/main/docs/media/icon.png" width="32" height="32" align="top" alt=""> <a href="https://github.com/dot-buddy/dot-buddy">Dot Buddy</a></h3>
+<p><b>The pet that tells you when your agent is done.</b><br>It walks on your windows, and speaks up when a session finishes or needs an answer. Claude Code works right away; Codex, Gemini CLI, opencode and others join through a hook.</p>
+<p><a href="https://dot-buddy.github.io/"><b>Download</b></a> · <a href="https://github.com/dot-buddy/dot-buddy#readme">Read more</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><img src="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/icon.png" width="32" height="32" align="top" alt=""> <a href="https://github.com/dot-buddy/pipden">pipden</a></h3>
+<p><b>The terminal for many Claude Code sessions.</b><br>The sidebar shows which session is running and which one is asking. Quit or reboot, and your tabs and conversations come back.</p>
+<p><a href="https://github.com/dot-buddy/pipden#install"><b>Install</b></a> · <a href="https://github.com/dot-buddy/pipden#readme">Read more</a></p>
+</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/dot-buddy/dot-buddy/main/docs/media/hero.gif" alt="Dot Buddy walking on a window and showing a speech bubble when a session finishes"></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/window-dark.png"><img src="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/window-light.png" alt="A pipden window with workspaces on the left and a terminal"></picture></td>
+</tr>
+</table>
 
-| | |
-|---|---|
-| **[The app](https://github.com/dot-buddy/dot-buddy)** | Install with `brew install --cask doldoldol21/tap/dot-buddy`. Works with Claude Code out of the box; Codex, Gemini CLI, Cursor, opencode and Aider through a hook. |
-| **[Characters](https://github.com/dot-buddy/characters)** | Characters people drew. [Browse the gallery](https://dot-buddy.github.io/characters/), download one and drop it on your pet, or add your own. |
+Use both, and now and then your pet drops into pipden to say hello. [Your app can invite it too.](https://github.com/dot-buddy/dot-buddy/blob/main/docs/visits.md)
 
-<p align="center"><a href="https://github.com/sponsors/doldoldol21"><img src="https://raw.githubusercontent.com/dot-buddy/dot-buddy/main/docs/media/sponsor.gif" width="560" alt="Sponsor Dot Buddy and get supporter-only characters"></a></p>
+## The pixel world
 
-도트 친구는 코딩 에이전트가 끝나면 알려 주는 맥 바탕화면 도트 펫이에요. [앱](https://github.com/dot-buddy/dot-buddy) · [캐릭터 갤러리](https://dot-buddy.github.io/characters/ko/) · [후원하기](https://github.com/sponsors/doldoldol21)
+- **[Characters](https://dot-buddy.github.io/characters/)**. Pets drawn by us and by the community. Add one from Dot Buddy's menu.
+- **[Design kit](https://dot-buddy.github.io/characters/design/)**. Emoji, stickers, SVGs and our own pixel font.
+- **[Universe guide](https://github.com/dot-buddy/characters/blob/main/design/UNIVERSE.md)**. The colours, type and drawing rules every app shares.
+
+## What you can count on
+
+- **Your work stays on your Mac.** No account, no statistics. Update checks are off until you allow them.
+- **Open source.** The apps are under the MIT License, and every release is signed.
+- **Quiet.** They tell you what you need to know and stay out of the way.
+
+## Join in
+
+- **Draw a character.** [Here is how](https://github.com/dot-buddy/characters#share-your-character). Yours appears in the app and the gallery, with your name on it.
+- **Tell us what's wrong or missing.** [Dot Buddy](https://github.com/dot-buddy/dot-buddy/issues) · [pipden](https://github.com/dot-buddy/pipden/issues)
+- **Support the work.** [Sponsors](https://github.com/sponsors/doldoldol21) get characters made only for them.
