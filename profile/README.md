@@ -21,7 +21,7 @@
 <td width="50%" valign="top">
 <h3><img src="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/icon.png" width="32" height="32" align="top" alt=""> <a href="https://github.com/dot-buddy/pipden">pipden</a></h3>
 <p><b>Twenty tabs open, one of them waiting for you. See which.</b><br>A small, fast terminal. Quit it or restart the Mac, and your windows and tabs come back. With Claude Code, it also shows which session needs you and brings the conversations back.</p>
-<p><a href="https://github.com/dot-buddy/pipden#install"><b>Install</b></a> · <a href="https://github.com/dot-buddy/pipden#readme">Read more</a></p>
+<p><a href="https://dot-buddy.github.io/pipden/"><b>Install</b></a> · <a href="https://github.com/dot-buddy/pipden#readme">Read more</a></p>
 </td>
 </tr>
 <tr>
