@@ -15,12 +15,12 @@
 <tr>
 <td width="50%" valign="top">
 <h3><img src="https://raw.githubusercontent.com/dot-buddy/dot-buddy/main/docs/media/icon.png" width="32" height="32" align="top" alt=""> <a href="https://github.com/dot-buddy/dot-buddy">Dot Buddy</a></h3>
-<p><b>The pet that tells you when your agent is done.</b><br>It walks on your windows, and speaks up when a session finishes or needs an answer. Claude Code works right away; Codex, Gemini CLI, opencode and others join through a hook.</p>
+<p><b>The pet that tells you when your agent is done.</b><br>It walks on your windows, and speaks up when a session finishes or needs an answer. Claude Code and Codex work right away; Gemini CLI, opencode and others join through a hook.</p>
 <p><a href="https://dot-buddy.github.io/"><b>Download</b></a> · <a href="https://github.com/dot-buddy/dot-buddy#readme">Read more</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><img src="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/icon.png" width="32" height="32" align="top" alt=""> <a href="https://github.com/dot-buddy/pipden">pipden</a></h3>
-<p><b>Twenty tabs open, one of them waiting for you. See which.</b><br>A small, fast terminal. Quit it or restart the Mac, and your windows and tabs come back. With Claude Code, it also shows which session needs you and brings the conversations back.</p>
+<p><b>Twenty tabs open, one of them waiting for you. See which.</b><br>A small, fast terminal. Quit it or restart the Mac, and your windows and tabs come back. With Claude Code and Codex, it also shows which session needs you and brings the conversations back.</p>
 <p><a href="https://dot-buddy.github.io/pipden/"><b>Install</b></a> · <a href="https://github.com/dot-buddy/pipden#readme">Read more</a></p>
 </td>
 </tr>

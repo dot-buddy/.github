@@ -15,12 +15,12 @@
 <tr>
 <td width="50%" valign="top">
 <h3><img src="https://raw.githubusercontent.com/dot-buddy/dot-buddy/main/docs/media/icon.png" width="32" height="32" align="top" alt=""> <a href="https://github.com/dot-buddy/dot-buddy/blob/main/README.ko.md">도트 친구</a></h3>
-<p><b>에이전트가 끝나면 알려 주는 펫</b><br>창 위를 걸어 다니다가 세션이 끝나거나 답을 기다리면 말을 걸어요. Claude Code는 바로 되고, Codex·Gemini CLI·opencode 등은 훅으로 연결해요.</p>
+<p><b>에이전트가 끝나면 알려 주는 펫</b><br>창 위를 걸어 다니다가 세션이 끝나거나 답을 기다리면 말을 걸어요. Claude Code와 Codex는 바로 되고, Gemini CLI·opencode 등은 훅으로 연결해요.</p>
 <p><a href="https://dot-buddy.github.io/ko/"><b>내려받기</b></a> · <a href="https://github.com/dot-buddy/dot-buddy/blob/main/README.ko.md">더 보기</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><img src="https://raw.githubusercontent.com/dot-buddy/pipden/main/docs/media/icon.png" width="32" height="32" align="top" alt=""> <a href="https://github.com/dot-buddy/pipden/blob/main/README.ko.md">pipden</a></h3>
-<p><b>탭은 스무 개, 나를 기다리는 탭은 하나. 한눈에 찾아요.</b><br>작고 빠른 터미널이에요. 앱을 끄거나 맥을 재부팅해도 창과 탭이 그대로 돌아와요. Claude Code를 쓰면 어느 세션이 나를 기다리는지도 보여 주고 대화까지 이어 줘요.</p>
+<p><b>탭은 스무 개, 나를 기다리는 탭은 하나. 한눈에 찾아요.</b><br>작고 빠른 터미널이에요. 앱을 끄거나 맥을 재부팅해도 창과 탭이 그대로 돌아와요. Claude Code나 Codex를 쓰면 어느 세션이 나를 기다리는지도 보여 주고 대화까지 이어 줘요.</p>
 <p><a href="https://dot-buddy.github.io/pipden/ko/"><b>설치</b></a> · <a href="https://github.com/dot-buddy/pipden/blob/main/README.ko.md">더 보기</a></p>
 </td>
 </tr>
